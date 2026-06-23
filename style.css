@@ -1,0 +1,228 @@
+body{
+     background: linear-gradient(180deg, #8fb08ff6 0%, #83bd76 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.emp{
+    margin-left:20em;
+}
+
+h2{
+    color:antiquewhite;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h3{
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.table{
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.table th{
+    background: #24255d;
+    color: white;
+    text-align: center;
+}
+
+.table td{
+    vertical-align: middle;
+    text-align: center;
+}
+
+.btn{
+    border-radius: 8px;
+    padding: 8px 15px;
+    background-color: rgba(43, 125, 43, 0.838);
+}
+
+.btn:hover{
+    background-color:  rgba(75, 125, 75, 0.773);
+}
+
+.card{
+    background-color: #24255d;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    padding-bottom: 30px;
+}
+
+.card h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color:antiquewhite;
+}
+
+.form-control,
+.form-select{
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.logout-btn{
+    float: right;
+}
+
+.dashboard-box{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.btn-warning{
+    color: white;
+}
+
+
+.navbar-custom{
+    background: #0d6efd;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+form{
+    background-color: #24255d;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    padding-bottom: 30px;
+}
+.emp {
+    background-color: #24255d;
+    width: 100%;
+    max-width: 480px; 
+    margin: 30px auto; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.emp h3 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.emp label {
+    display: block;
+    color: #a4a6cf; 
+    font-size: 0.9rem;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.emp .form-control {
+    width: 100% ;
+    padding: 12px 16px ;
+    border: none ;
+    border-radius: 8px ;
+    background-color: #ffffff ;
+    color: #222222 ;
+    font-size: 1rem ;
+    box-sizing: border-box;
+}
+
+.emp textarea.form-control::placeholder {
+    color: #b3b3b3;
+}
+
+.emp .btn-primary {
+    background-color: #276931 ;
+    border: 1px solid #3c8247 ;
+    color: #ffffff ;
+    padding: 10px 24px ;
+    font-size: 1rem ;
+    font-weight: 500 ;
+    border-radius: 8px ;
+    display: inline-block;
+    margin-top: 10px;
+    width: auto ; 
+    transition: background-color 0.2s ease, transform 0.1s ease ;
+}
+
+.emp .btn-primary:hover {
+    background-color: #1e5226 ;
+    border-color: #1e5226 ;
+}
+
+.emp .btn-primary:active {
+    transform: scale(0.98);
+}
+
+.emp-box{
+    background: #fff;
+    border-radius: 18px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.emp-top{
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px;
+}
+
+.emp-heading{
+    font-size: 24px;
+    font-weight: 700;
+    color: #222;
+}
+
+.emp-body{
+    background: #fff;
+    padding: 30px;
+}
+
+.emp-body .form-control{
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.emp-body .form-control:focus{
+    border-color: #198754;
+    box-shadow: 0 0 8px rgba(25,135,84,0.2);
+}
+
+.emp-bottom{
+    background: #fff;
+    border-top: 1px solid #e5e5e5;
+    padding: 20px;
+}
+
+.emp-bottom .btn{
+    height: 50px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
